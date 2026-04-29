@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>System Prompt: The Megsy AI Ecosystem Build 1. Core Concept &amp; Identity Brand Name: Megsy (ميغسي) - An all-in-one Artificial Intelligence platform. Core Value: A premium, minimalist, and high-end &quot;Everything AI&quot; hub for creators and professionals. Design Language: Glassmorphism UI. Priority on transparency, frosted glass effects, subtle blurs, high-quality typography, and sophisticated interactive components. Use a sleek Dark/Light mode system with a premium aesthetic. 2. Technical Architecture Frontend: React with Tailwind CSS. Backend &amp; Auth: Supabase for database management, user authentication, and real-time features. UI Components: Use Lucide-React for icons, Radix UI for accessible primitives, and Framer Motion for smooth, high-end animations. 3. Key Modules &amp; Features A. The AI Creative Suite Megsy Chat: A conversational interface with support for multiple LLMs, featuring code highlighting, markdown rendering, and memory. Image &amp; Video Forge: Integrated interfaces for text-to-image and text-to-video generation (supporting models like Kling, Sora, or similar APIs). Megsy Engine (File Management): A comprehensive file processing system allowing users to upload, analyze, and manage documents, images, and datasets with AI insights. B. Operational Modes Plan Mode: An AI-consultant interface that analyzes user requests, asks clarifying questions, and structures a project plan before any execution. Work Mode: The execution layer where the AI performs tasks, generates files, and builds components based on the finalized plan. C. Business &amp; Monetization Subscription System: Three distinct tiers (Basic, Pro, Ultra) with gated access to advanced models and features. Affiliate Ecosystem: A dedicated dashboard for partners featuring a 20% lifetime commission model, automated tracking, and referral link generation. 4. UI/UX Requirements Navigation: A minimalist sidebar or top-nav with &quot;Glass&quot; effects. Dashboard: A unified hub showing credit balance, recent projects, and quick-action buttons for all AI tools. Responsiveness: Perfect performance across mobile, tablet, and desktop. Error Handling: Robust, user-friendly error states and loading skeletons to ensure a seamless &quot;no-break&quot; experience. 5. Developer Instructions (The &quot;No-Issues&quot; Rule) Generate clean, modular, and reusable React components. Ensure all Supabase hooks are optimized for performance. Maintain strict TypeScript types (if applicable) or high-quality JavaScript patterns to prevent runtime errors. Follow a &quot;Mobile-First&quot; approach while maintaining the premium desktop experience. 6. Final Goal Build a production-ready, scalable SaaS platform that feels like a futuristic, elite digital workstation. Every interaction must feel fluid, and every visual element must contribute to the &quot;Megsy&quot; premium brand identity.</title>
+<meta name="description" content="System Prompt: The Megsy AI Ecosystem Build 1. Core Concept &amp; Identity Brand Name: Megsy (ميغسي) - An all-in-one Artificial Intelligence platform. Core Value: A premium, minimalist, and high-end &quot;Everything AI&quot; hub for creators and professionals. Design Language: Glassmorphism UI. Priority on transparency, frosted glass effects, subtle blurs, high-quality typography, and sophisticated interactive components. Use a sleek Dark/Light mode system with a premium aesthetic. 2. Technical Architecture Frontend: React with Tailwind CSS. Backend &amp; Auth: Supabase for database management, user authentication, and real-time features. UI Components: Use Lucide-React for icons, Radix UI for accessible primitives, and Framer Motion for smooth, high-end animations. 3. Key Modules &amp; Features A. The AI Creative Suite Megsy Chat: A conversational interface with support for multiple LLMs, featuring code highlighting, markdown rendering, and memory. Image &amp; Video Forge: Integrated interfaces for text-to-image and text-to-video generation (supporting models like Kling, Sora, or similar APIs). Megsy Engine (File Management): A comprehensive file processing system allowing users to upload, analyze, and manage documents, images, and datasets with AI insights. B. Operational Modes Plan Mode: An AI-consultant interface that analyzes user requests, asks clarifying questions, and structures a project plan before any execution. Work Mode: The execution layer where the AI performs tasks, generates files, and builds components based on the finalized plan. C. Business &amp; Monetization Subscription System: Three distinct tiers (Basic, Pro, Ultra) with gated access to advanced models and features. Affiliate Ecosystem: A dedicated dashboard for partners featuring a 20% lifetime commission model, automated tracking, and referral link generation. 4. UI/UX Requirements Navigation: A minimalist sidebar or top-nav with &quot;Glass&quot; effects. Dashboard: A unified hub showing credit balance, recent projects, and quick-action buttons for all AI tools. Responsiveness: Perfect performance across mobile, tablet, and desktop. Error Handling: Robust, user-friendly error states and loading skeletons to ensure a seamless &quot;no-break&quot; experience. 5. Developer Instructions (The &quot;No-Issues&quot; Rule) Generate clean, modular, and reusable React components. Ensure all Supabase hooks are optimized for performance. Maintain strict TypeScript types (if applicable) or high-quality JavaScript patterns to prevent runtime errors. Follow a &quot;Mobile-First&quot; approach while maintaining the premium desktop experience. 6. Final Goal Build a production-ready, scalable SaaS platform that feels like a futuristic, elite digital workstation. Every interaction must feel fluid, and every visual element must contribute to the &quot;Megsy&quot; premium brand identity. — موقع منشور بواسطة Webly" />
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography,aspect-ratio"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: { extend: { fontFamily: { sans: ['Cairo', 'Inter', 'system-ui', 'sans-serif'] } } }
+  };
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  html, body, #root { margin: 0; min-height: 100%; }
+  body { font-family: 'Cairo', 'Inter', system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif; background: #0f172a; color: #f8fafc; }
+  .webly-loader { min-height: 100vh; display: grid; place-items: center; color: #94a3b8; }
+</style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.3.1",
+    "react/jsx-runtime": "https://esm.sh/react@18.3.1/jsx-runtime",
+    "react/jsx-dev-runtime": "https://esm.sh/react@18.3.1/jsx-dev-runtime",
+    "react-dom": "https://esm.sh/react-dom@18.3.1",
+    "react-dom/client": "https://esm.sh/react-dom@18.3.1/client",
+    "react-router-dom": "https://esm.sh/react-router-dom@6.26.2?deps=react@18.3.1,react-dom@18.3.1",
+    "lucide-react": "https://esm.sh/lucide-react@0.468.0?deps=react@18.3.1",
+    "framer-motion": "https://esm.sh/framer-motion@11.11.17?deps=react@18.3.1,react-dom@18.3.1",
+    "clsx": "https://esm.sh/clsx@2.1.1",
+    "zustand": "https://esm.sh/zustand@5.0.1?deps=react@18.3.1",
+    "zustand/": "https://esm.sh/zustand@5.0.1/",
+    "recharts": "https://esm.sh/recharts@2.13.3?deps=react@18.3.1,react-dom@18.3.1",
+    "date-fns": "https://esm.sh/date-fns@4.1.0",
+    "nanoid": "https://esm.sh/nanoid@5.0.9"
+  }
+}
+</script>
+<script src="https://unpkg.com/@babel/standalone@7.25.6/babel.min.js"></script>
+</head>
+<body>
+<div id="root"><div class="webly-loader">جارٍ تحميل التطبيق...</div></div>
+
+<script>
+  // ───── Webly runtime config ─────
+  window.__WEBLY__ = {
+    projectId: "cf457c71-2d3f-4010-9f52-19b2c5951875",
+    apiBase: "https://wxphtsgezburjqoqiqqo.supabase.co/functions/v1/webly-app-api/cf457c71-2d3f-4010-9f52-19b2c5951875",
+    proxyBase: "https://wxphtsgezburjqoqiqqo.supabase.co/functions/v1/webly-proxy/cf457c71-2d3f-4010-9f52-19b2c5951875",
+  };
+  window.__SUPABASE_CONFIG__ = null;
+
+  // ───── Session id for app data ownership ─────
+  if (!localStorage.getItem('webly_session')) {
+    localStorage.setItem('webly_session', 'sess_' + Math.random().toString(36).slice(2) + Date.now().toString(36));
+  }
+  const _sess = localStorage.getItem('webly_session');
+
+  // ───── Single fetch interceptor: rewrite /api/data/* and /api/proxy/* ─────
+  (function(){
+    const origFetch = window.fetch.bind(window);
+    window.fetch = function(input, init){
+      try {
+        let url = typeof input === 'string' ? input : (input && input.url) || '';
+        let newInput = input;
+        if (typeof url === 'string') {
+          if (url.startsWith('/api/data/')) {
+            const newUrl = window.__WEBLY__.apiBase + url.replace(/^\/api\/data/, '');
+            newInput = (typeof input === 'string') ? newUrl : new Request(newUrl, input);
+          } else if (url.startsWith('/api/proxy/')) {
+            const newUrl = window.__WEBLY__.proxyBase + url.replace(/^\/api\/proxy/, '');
+            newInput = (typeof input === 'string') ? newUrl : new Request(newUrl, input);
+          }
+        }
+        init = init || {};
+        const headers = new Headers(init.headers || (typeof input !== 'string' ? input.headers : undefined));
+        if (!headers.has('x-webly-session')) headers.set('x-webly-session', _sess);
+        init.headers = headers;
+        return origFetch(newInput, init);
+      } catch(_) {
+        return origFetch(input, init);
+      }
+    };
+  })();
+</script>
+
+<script>
+  // ───── In-browser module loader ─────
+  const FILES = {"/main.jsx":"import React from \"react\";\nimport { createRoot } from \"react-dom/client\";\nimport { BrowserRouter } from \"react-router-dom\";\nimport App from \"./App\";\n\ncreateRoot(document.getElementById(\"root\")).render(\n  <BrowserRouter>\n    <App />\n  </BrowserRouter>\n);\n","/App.jsx":"import React from 'react';\nimport { BrowserRouter as Router, Routes, Route } from 'react-router-dom';\nimport Navbar from './components/Navbar';\nimport Footer from './components/Footer';\nimport Home from './pages/Home';\n// Placeholder pages - will be created in next steps\nconst ComingSoon = () => (\n    <div className=\"min-h-screen bg-black text-white flex items-center justify-center\">\n        <h1 className=\"text-4xl font-bold\">Coming Soon</h1>\n    </div>\n);\n\nconst NotFound = () => (\n    <div className=\"min-h-screen bg-black text-white flex items-center justify-center\">\n        <div className=\"text-center\">\n            <h1 className=\"text-9xl font-black tracking-tight bg-clip-text text-transparent from-orange-400 via-amber-400 to-yellow-300 animate-pulse\">404</h1>\n            <p className=\"mt-4 text-2xl text-neutral-300\">Page Not Found</p>\n        </div>\n    </div>\n);\n\n\nfunction App() {\n    return (\n        <div className=\"bg-black text-neutral-100 font-sans\">\n            <Navbar />\n            <main>\n                <Routes>\n                    <Route path=\"/\" element={<Home />} />\n                    <Route path=\"/features\" element={<ComingSoon />} />\n                    <Route path=\"/pricing\" element={<ComingSoon />} />\n                    <Route path=\"/affiliates\" element={<ComingSoon />} />\n                    <Route path=\"/about\" element={<ComingSoon />} />\n                    <Route path=\"/contact\" element={<ComingSoon />} />\n                    <Route path=\"*\" element={<NotFound />} />\n                </Routes>\n            </main>\n            <Footer />\n        </div>\n    );\n}\n\nexport default App;\n","/components/Navbar.jsx":"import React, { useState, useEffect } from 'react';\nimport { NavLink } from 'react-router-dom';\nimport { Menu, X, Zap } from 'lucide-react';\n\nconst NavLinks = ({ className }) => (\n    <div className={`flex items-center gap-6 ${className}`}>\n        <NavLink to=\"/features\" className=\"text-sm font-medium text-neutral-300 hover:text-white transition-colors\">Features</NavLink>\n        <NavLink to=\"/pricing\" className=\"text-sm font-medium text-neutral-300 hover:text-white transition-colors\">Pricing</NavLink>\n        <NavLink to=\"/affiliates\" className=\"text-sm font-medium text-neutral-300 hover:text-white transition-colors\">Affiliates</NavLink>\n        <NavLink to=\"/about\" className=\"text-sm font-medium text-neutral-300 hover:text-white transition-colors\">About</NavLink>\n    </div>\n);\n\nconst Navbar = () => {\n    const [isOpen, setIsOpen] = useState(false);\n    const [isScrolled, setIsScrolled] = useState(false);\n\n    useEffect(() => {\n        const handleScroll = () => {\n            setIsScrolled(window.scrollY > 10);\n        };\n        window.addEventListener('scroll', handleScroll);\n        return () => window.removeEventListener('scroll', handleScroll);\n    }, []);\n\n    const baseClasses = \"fixed top-0 left-0 right-0 z-50 transition-all duration-300\";\n    const scrolledClasses = \"py-3 bg-black/50 border-b border-white/[0.05] backdrop-blur-xl\";\n    const topClasses = \"py-5 bg-transparent\";\n\n    return (\n        <header className={`${baseClasses} ${isScrolled ? scrolledClasses : topClasses}`}>\n            <div className=\"container mx-auto px-4 flex justify-between items-center\">\n                <NavLink to=\"/\" className=\"flex items-center gap-2\">\n                    {/* <Zap className=\"w-7 h-7 text-fuchsia-400\" /> */}\n                     <svg width=\"32\" height=\"32\" viewBox=\"0 0 100 100\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M50 0L100 28.8675V86.6025L50 115.47L0 86.6025V28.8675L50 0Z\" fill=\"url(#paint0_linear_1_2)\"/><defs><linearGradient id=\"paint0_linear_1_2\" x1=\"50\" y1=\"0\" x2=\"50\" y2=\"115.47\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#9333EA\"/><stop offset=\"1\" stop-color=\"#E933A9\"/></linearGradient></defs></svg>\n                    <span className=\"text-2xl font-bold tracking-tighter text-white\">Megsy</span>\n                </NavLink>\n\n                <nav className=\"hidden md:flex items-center gap-8\">\n                    <NavLinks />\n                </nav>\n\n                <div className=\"hidden md:flex items-center gap-4\">\n                    <NavLink to=\"/login\" className=\"text-sm font-medium text-neutral-300 hover:text-white transition-colors\">Log In</NavLink>\n                    <button className=\"px-5 py-2.5 text-sm font-semibold text-white bg-gradient-to-r from-orange-500 to-red-500 rounded-full hover:scale-105 shadow-[0_0_20px_rgba(255,100,0,0.5)] transition-all duration-300\">\n                        Get Started\n                    </button>\n                </div>\n\n                <div className=\"md:hidden\">\n                    <button onClick={() => setIsOpen(!isOpen)} className=\"text-white\">\n                        {isOpen ? <X size={24} /> : <Menu size={24} />}\n                    </button>\n                </div>\n            </div>\n\n            {/* Mobile Menu */}\n            {isOpen && (\n                <div className=\"md:hidden mt-4 pt-4 pb-6 border-t border-white/10 bg-black/80 backdrop-blur-lg\">\n                     <div className='flex flex-col px-4 gap-y-5'>\n                        <NavLinks className=\"flex-col !items-start gap-4\"/>\n                        <div className=\"flex flex-col gap-4 pt-4 border-t border-white/10\">\n                             <NavLink to=\"/login\" className=\"text-sm font-medium text-neutral-300 hover:text-white transition-colors\">Log In</NavLink>\n                            <button className=\"w-full px-5 py-2.5 text-sm font-semibold text-white bg-gradient-to-r from-orange-500 to-red-500 rounded-full hover:scale-105 shadow-[0_0_20px_rgba(255,100,0,0.5)] transition-all duration-300\">\n                                Get Started\n                            </button>\n                        </div>\n                    </div>\n                </div>\n            )}\n        </header>\n    );\n};\n\nexport default Navbar;\n","/components/Footer.jsx":"import React from 'react';\nimport { NavLink } from 'react-router-dom';\n\nconst Footer = () => {\n    const currentYear = new Date().getFullYear();\n\n    const footerSections = [\n        {\n            title: 'Platform',\n            links: [\n                { text: 'Features', href: '/features' },\n                { text: 'Pricing', href: '/pricing' },\n                { text: 'Megsy Chat', href: '/chat' },\n                { text: 'Image Forge', href: '/forge' },\n            ],\n        },\n        {\n            title: 'Company',\n            links: [\n                { text: 'About Us', href: '/about' },\n                { text: 'Careers', href: '/careers' },\n                { text: 'Blog', href: '/blog' },\n                { text: 'Contact', href: '/contact' },\n            ],\n        },\n        {\n            title: 'Resources',\n            links: [\n                { text: 'Documentation', href: '/docs' },\n                { text: 'API Status', href: '/status' },\n                { text: 'Support', href: '/support' },\n            ],\n        },\n         {\n            title: 'Legal',\n            links: [\n                { text: 'Privacy Policy', href: '/privacy' },\n                { text: 'Terms of Service', href: '/terms' },\n            ],\n        },\n    ];\n\n    return (\n        <footer className=\"bg-neutral-950/50 border-t border-white/10 text-neutral-400\">\n            <div className=\"container mx-auto px-4 py-16 md:py-24 grid grid-cols-2 md:grid-cols-5 gap-8\">\n                <div className=\"col-span-2 md:col-span-1 mb-8 md:mb-0\">\n                     <NavLink to=\"/\" className=\"flex items-center gap-2 mb-4\">\n                         <svg width=\"32\" height=\"32\" viewBox=\"0 0 100 100\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M50 0L100 28.8675V86.6025L50 115.47L0 86.6025V28.8675L50 0Z\" fill=\"url(#paint0_linear_1_2)\"/><defs><linearGradient id=\"paint0_linear_1_2\" x1=\"50\" y1=\"0\" x2=\"50\" y2=\"115.47\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#9333EA\"/><stop offset=\"1\" stop-color=\"#E933A9\"/></linearGradient></defs></svg>\n                        <span className=\"text-2xl font-bold tracking-tighter text-white\">Megsy</span>\n                    </NavLink>\n                     <p className=\"text-sm text-neutral-500 max-w-xs\">\n                        The all-in-one Artifical Intelligence platform for creators and professionals.\n                    </p>\n                </div>\n\n                {footerSections.map((section) => (\n                    <div key={section.title}>\n                        <h3 className=\"font-semibold text-white mb-4\">{section.title}</h3>\n                        <ul className=\"space-y-3\">\n                            {section.links.map((link) => (\n                                <li key={link.text}>\n                                    <NavLink to={link.href} className=\"text-sm hover:text-white transition-colors\">\n                                        {link.text}\n                                    </NavLink>\n                                </li>\n                            ))}\n                        </ul>\n                    </div>\n                ))}\n            </div>\n\n            <div className=\"border-t border-white/10 py-6\">\n                 <div className=\"container mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-sm\">\n                    <p>&copy; {currentYear} Megsy AI. All rights reserved.</p>\n                    {/* <div className=\"flex gap-4 mt-4 md:mt-0\"> Socials </div> */}\n                </div>\n            </div>\n        </footer>\n    );\n};\n\nexport default Footer;\n","/pages/Home.jsx":"import React from 'react';\nimport { motion } from 'framer-motion';\nimport { ArrowRight, Bot, Image, FileText, Group, Target, Award, Zap } from 'lucide-react';\n\nconst Hero = () => (\n    <section className=\"relative min-h-screen flex items-center justify-center text-center overflow-hidden bg-black\">\n        <div className=\"absolute inset-0 bg-black/50 backdrop-blur-sm z-10\"></div>\n        <div \n            className=\"absolute inset-0 w-full h-full bg-cover bg-center opacity-20\"\n            style={{ backgroundImage: `url('https://images.pexels.com/photos/17485706/pexels-photo-17485706.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940')` }}\n        ></div>\n         <div className=\"absolute -top-1/4 -right-1/4 w-1/2 h-1/2 bg-gradient-to-bl from-fuchsia-600/50 to-transparent rounded-full blur-3xl animate-pulse\"></div>\n        <div className=\"absolute -bottom-1/4 -left-1/4 w-1/2 h-1/2 bg-gradient-to-tr from-sky-600/40 to-transparent rounded-full blur-3xl animate-pulse delay-500\"></div>\n\n        <motion.div \n            initial={{ opacity: 0, y: 20 }}\n            animate={{ opacity: 1, y: 0 }}\n            transition={{ duration: 0.8, ease: 'easeOut' }}\n            className=\"relative z-20 container mx-auto px-4\"\n        >\n            <h1 className=\"text-6xl md:text-7xl lg:text-8xl font-black tracking-tight uppercase text-white\">\n                The <span className=\"bg-clip-text text-transparent bg-gradient-to-r from-violet-400 via-fuchsia-400 to-pink-400\">Everything</span> AI\n            </h1>\n            <p className=\"mt-6 max-w-3xl mx-auto text-lg md:text-xl text-neutral-300\">\n                Megsy is a premium, all-in-one AI hub for creators and professionals. A futuristic, elite digital workstation designed for maximum creativity and productivity.\n            </p>\n            <div className=\"mt-10 flex flex-col sm:flex-row items-center justify-center gap-4\">\n                <button className=\"px-8 py-4 w-full sm:w-auto text-lg font-semibold text-white bg-gradient-to-r from-orange-500 via-red-500 to-red-600 rounded-full hover:scale-105 shadow-[0_0_30px_rgba(255,100,0,0.6)] transition-all duration-300 flex items-center justify-center gap-2\">\n                    Start For Free <ArrowRight size={20} />\n                </button>\n                <button className=\"px-8 py-4 w-full sm:w-auto text-lg font-semibold text-white bg-white/[0.05] border border-white/10 rounded-full hover:bg-white/10 backdrop-blur-lg transition-colors duration-300\">\n                    How it Works\n                </button>\n            </div>\n        </motion.div>\n    </section>\n);\n\nconst FeatureCard = ({ icon: Icon, title, description }) => (\n    <motion.div \n        initial={{ opacity: 0, y: 50 }}\n        whileInView={{ opacity: 1, y: 0 }}\n        viewport={{ once: true, amount: 0.3 }}\n        transition={{ duration: 0.6, ease: 'easeOut' }}\n        className=\"rounded-3xl p-8 border border-white/[0.07] bg-white/[0.02] backdrop-blur-xl hover:border-white/20 transition-all duration-300 transform hover:-translate-y-2 h-full flex flex-col\"\n    >\n        <div className=\"w-14 h-14 rounded-2xl bg-gradient-to-br from-violet-500 to-fuchsia-500 flex items-center justify-center\">\n            <Icon className=\"text-white w-8 h-8\" />\n        </div>\n        <h3 className=\"mt-6 text-2xl font-bold text-white\">{title}</h3>\n        <p className=\"mt-2 text-neutral-400 flex-grow\">{description}</p>\n    </motion.div>\n);\n\nconst Features = () => (\n    <section className=\"py-24 md:py-32 bg-neutral-950\">\n        <div className=\"container mx-auto px-4\">\n            <div className=\"text-center max-w-3xl mx-auto\">\n                <h2 className=\"text-5xl md:text-6xl font-black tracking-tight text-white uppercase\">\n                    AI Creative <span className=\"bg-clip-text text-transparent bg-gradient-to-r from-emerald-400 via-cyan-400 to-sky-400\">Suite</span>\n                </h2>\n                <p className=\"mt-4 text-lg text-neutral-400\">\n                    A unified set of powerful tools to assist you in any creative or professional task, from ideation to final execution.\n                </p>\n            </div>\n            <div className=\"mt-16 grid md:grid-cols-2 lg:grid-cols-3 gap-8\">\n                <FeatureCard \n                    icon={Bot} \n                    title=\"Megsy Chat\"\n                    description=\"A fluid conversational interface with support for multiple leading LLMs, featuring real-time code highlighting, markdown rendering, and persistent memory for context-aware conversations.\"\n                />\n                <FeatureCard \n                    icon={Image} \n                    title=\"Image & Video Forge\"\n                    description=\"Integrated interfaces for cutting-edge text-to-image and text-to-video generation. Bring your concepts to life with models like Sora, Kling, and more, directly within your workflow.\"\n                />\n                <FeatureCard \n                    icon={FileText}\n                    title=\"Megsy Engine\"\n                    description=\"A comprehensive file processing system. Upload, analyze, and manage documents, images, and datasets. Extract insights, get summaries, and transform data with powerful AI models.\"\n                />\n            </div>\n        </div>\n    </section>\n);\n\nconst Modes = () => (\n    <section className=\"py-24 md:py-32 bg-black\">\n         <div className=\"container mx-auto px-4\">\n             <div className=\"text-center max-w-3xl mx-auto\">\n                <h2 className=\"text-5xl md:text-6xl font-black tracking-tight text-white uppercase\">\n                    <span className=\"bg-clip-text text-transparent bg-gradient-to-r from-orange-400 via-amber-400 to-yellow-300\">Dual-Mode</span> Operation\n                </h2>\n                <p className=\"mt-4 text-lg text-neutral-400\">\n                    Megsy operates in two distinct modes, providing a structured workflow from high-level planning to hands-on execution.\n                </p>\n            </div>\n            <div className=\"mt-16 grid lg:grid-cols-2 gap-8 lg:gap-12 items-center\">\n                <motion.div\n                     initial={{ opacity: 0, x: -50 }}\n                    whileInView={{ opacity: 1, x: 0 }}\n                    viewport={{ once: true, amount: 0.3 }}\n                    transition={{ duration: 0.7, ease: 'easeOut' }}\n                >\n                    <h3 className=\"flex items-center gap-3 text-3xl font-bold text-white mb-4\">\n                        <div className=\"w-12 h-12 rounded-lg bg-white/10 flex items-center justify-center\"><Target className=\"w-6 h-6 text-sky-400\" /></div>\n                        Plan Mode\n                    </h3>\n                    <p className=\"text-neutral-300 text-lg mb-6\">Think of it as your AI consultant. It analyzes your request, asks clarifying questions to understand the full scope, and then structures a detailed project plan. No work begins until the strategy is perfect.</p>\n                    <ul className=\"space-y-3 text-neutral-400\">\n                        <li className=\"flex items-center gap-3\"><Zap size={18} className=\"text-sky-400\" /> Deconstructs complex requests.</li>\n                        <li className=\"flex items-center gap-3\"><Zap size={18} className=\"text-sky-400\" /> Establishes clear goals and deliverables.</li>\n                        <li className=\"flex items-center gap-3\"><Zap size={18} className=\"text-sky-400\" /> Allows for user feedback before execution.</li>\n                    </ul>\n                </motion.div>\n                <motion.div \n                    className=\"w-full h-80 lg:h-96 rounded-3xl overflow-hidden mt-8 lg:mt-0\"\n                     initial={{ opacity: 0, scale: 0.8 }}\n                    whileInView={{ opacity: 1, scale: 1 }}\n                    viewport={{ once: true, amount: 0.5 }}\n                    transition={{ duration: 0.7, ease: 'easeOut' }}\n                >\n                    <img src=\"https://images.pexels.com/photos/14314636/pexels-photo-14314636.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940\" alt=\"Plan Mode Illustration\" className=\"w-full h-full object-cover\" />\n                </motion.div>\n            </div>\n             <div className=\"mt-16 lg:mt-24 grid lg:grid-cols-2 gap-8 lg:gap-12 items-center\">\n                 <motion.div \n                    className=\"w-full h-80 lg:h-96 rounded-3xl overflow-hidden mt-8 lg:mt-0 lg:order-last\"\n                    initial={{ opacity: 0, scale: 0.8 }}\n                    whileInView={{ opacity: 1, scale: 1 }}\n                    viewport={{ once: true, amount: 0.5 }}\n                    transition={{ duration: 0.7, ease: 'easeOut' }}\n                >\n                    <img src=\"https://images.pexels.com/photos/17485741/pexels-photo-17485741.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940\" alt=\"Work Mode Illustration\" className=\"w-full h-full object-cover\" />\n                </motion.div>\n                <motion.div\n                    className=\"lg:order-first\"\n                     initial={{ opacity: 0, x: 50 }}\n                     whileInView={{ opacity: 1, x: 0 }}\n                     viewport={{ once: true, amount: 0.3 }}\n                     transition={{ duration: 0.7, ease: 'easeOut' }}\n                >\n                    <h3 className=\"flex items-center gap-3 text-3xl font-bold text-white mb-4\">\n                         <div className=\"w-12 h-12 rounded-lg bg-white/10 flex items-center justify-center\"><Group className=\"w-6 h-6 text-fuchsia-400\" /></div>\n                        Work Mode\n                    </h3>\n                    <p className=\"text-neutral-300 text-lg mb-6\">The execution layer. Once the plan is approved, the AI gets to work. It performs tasks, generates files, writes code, and builds components, turning the strategic plan into tangible output.</p>\n                    <ul className=\"space-y-3 text-neutral-400\">\n                        <li className=\"flex items-center gap-3\"><Zap size={18} className=\"text-fuchsia-400\" /> Generates code, content, and assets.</li>\n                        <li className=\"flex items-center gap-3\"><Zap size={18} className=\"text-fuchsia-400\" /> Provides real-time progress updates.</li>\n                        <li className=\"flex items-center gap-3\"><Zap size={18} className=\"text-fuchsia-400\" /> Integrates seamlessly with your existing tools.</li>\n                    </ul>\n                </motion.div>\n            </div>\n        </div>\n    </section>\n)\n\n\nconst AffiliateSection = () => (\n    <section className=\"py-24 md:py-32 bg-neutral-950\">\n        <div className=\"container mx-auto px-4\">\n            <div className=\"relative rounded-3xl p-10 md:p-16 overflow-hidden bg-gradient-to-r from-violet-900/50 via-fuchsia-900/50 to-pink-900/50 border border-white/10\">\n                 <div className=\"absolute inset-0 bg-black/30 backdrop-blur-lg\"></div>\n                <div className=\"relative z-10 grid md:grid-cols-2 gap-8 items-center\">\n                    <div>\n                         <div className=\"inline-flex items-center gap-2 px-4 py-1 mb-4 text-sm font-medium text-emerald-300 bg-emerald-500/10 rounded-full border border-emerald-500/20\">\n                            <Award size={16} /> Affiliate Program\n                          </div>\n                        <h2 className=\"text-4xl md:text-5xl font-bold tracking-tight text-white\">Partner with Megsy. <br/> Grow with AI.</h2>\n                        <p className=\"mt-4 text-lg text-neutral-300 max-w-lg\">Join our affiliate ecosystem and earn a 20% lifetime commission on every referral. Get access to a dedicated dashboard, automated tracking, and all the resources you need to succeed.</p>\n                    </div>\n                    <div className='flex items-center justify-center md:justify-end'>\n                         <button className=\"px-8 py-4 text-lg font-semibold text-black bg-white rounded-full hover:scale-105 shadow-[0_0_30px_rgba(255,255,255,0.3)] transition-all duration-300 flex items-center gap-2\">\n                            Become a Partner <ArrowRight size={20} />\n                        </button>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n);\n\nconst Home = () => {\n    return (\n        <div>\n            <Hero />\n            <Features />\n            <Modes />\n            <AffiliateSection />\n            {/* Final CTA could be anoter component */}\n        </div>\n    );\n};\n\nexport default Home;\n"};
+  const ENTRY = "/main.jsx";
+  const moduleCache = Object.create(null);
+
+  function tryResolve(path) {
+    if (FILES[path] !== undefined) return path;
+    for (const ext of ['.jsx', '.tsx', '.js', '.ts', '.css']) {
+      if (FILES[path + ext] !== undefined) return path + ext;
+    }
+    for (const ext of ['.jsx', '.tsx', '.js', '.ts']) {
+      if (FILES[path + '/index' + ext] !== undefined) return path + '/index' + ext;
+    }
+    return null;
+  }
+
+  function resolvePath(from, spec) {
+    // External (bare) — handled via importmap
+    if (!spec.startsWith('.') && !spec.startsWith('/')) return null;
+    const base = from.replace(/[^/]+$/, '');
+    const raw = spec.startsWith('/') ? spec : (base + spec);
+    const segs = [];
+    for (const s of raw.split('/')) {
+      if (s === '' || s === '.') continue;
+      if (s === '..') segs.pop();
+      else segs.push(s);
+    }
+    return tryResolve('/' + segs.join('/'));
+  }
+
+  function transformJs(code, path) {
+    const presets = [['react', { runtime: 'classic' }]];
+    if (/\.tsx?$/.test(path)) presets.push(['typescript', { allExtensions: true, isTSX: true }]);
+    return Babel.transform(code, {
+      presets, plugins: [], filename: path, sourceType: 'module',
+    }).code;
+  }
+
+  // CSS imports → JS module that injects a <style> tag and exports {}
+  function makeCssModule(cssText, path) {
+    const safe = JSON.stringify(cssText);
+    return [
+      "const __css = " + safe + ";",
+      "const __style = document.createElement('style');",
+      "__style.setAttribute('data-webly-css', " + JSON.stringify(path) + ");",
+      "__style.textContent = __css;",
+      "document.head.appendChild(__style);",
+      "export default __css;",
+    ].join('\n');
+  }
+
+  // Match import / export-from / dynamic import statements (handles single + double quotes)
+  const IMPORT_RE = /(\bimport\s+(?:[\w*\s{},$]+\s+from\s+)?|\bexport\s+\*\s+from\s+|\bexport\s+\{[^}]*\}\s+from\s+|\bimport\s*\(\s*)(["'])([^"']+)(\2)/g;
+
+  async function loadModule(path) {
+    if (moduleCache[path]) return moduleCache[path];
+    const src = FILES[path];
+    if (src === undefined) throw new Error('Module not found: ' + path);
+
+    let code;
+    if (path.endsWith('.css')) {
+      code = makeCssModule(src, path);
+    } else {
+      code = transformJs(src, path);
+
+      // Find every relative dep and pre-load it
+      const deps = [];
+      let m;
+      const re = new RegExp(IMPORT_RE.source, 'g');
+      while ((m = re.exec(code)) !== null) {
+        const spec = m[3];
+        const resolved = resolvePath(path, spec);
+        if (resolved) deps.push({ spec, resolved });
+      }
+      const depUrls = {};
+      for (const d of deps) {
+        depUrls[d.spec] = await loadModule(d.resolved);
+      }
+      const re2 = new RegExp(IMPORT_RE.source, 'g');
+      code = code.replace(re2, function(_full, prefix, q, spec, q2){
+        if (depUrls[spec]) return prefix + q + depUrls[spec] + q2;
+        return _full;
+      });
+    }
+
+    const blob = new Blob([code], { type: 'text/javascript' });
+    const url = URL.createObjectURL(blob);
+    moduleCache[path] = url;
+    return url;
+  }
+
+  (async () => {
+    try {
+      const entryUrl = await loadModule(ENTRY);
+      await import(entryUrl);
+    } catch (err) {
+      console.error('[Webly]', err);
+      const msg = (err && err.stack) ? err.stack : String(err);
+      document.getElementById('root').innerHTML =
+        '<div style="padding:24px;font-family:ui-monospace,monospace;direction:ltr;text-align:left;min-height:100vh;background:#0f172a">' +
+        '<h2 style="color:#f87171;margin:0 0 12px">Webly Runtime Error</h2>' +
+        '<pre style="white-space:pre-wrap;color:#fecaca;background:#1e293b;padding:16px;border-radius:8px;border:1px solid #b91c1c;font-size:13px">' +
+        msg.replace(/[&<>]/g, function(c){ return ({ '&':'&amp;','<':'&lt;','>':'&gt;' })[c]; }) +
+        '</pre></div>';
+    }
+  })();
+</script>
+</body>
+</html>
